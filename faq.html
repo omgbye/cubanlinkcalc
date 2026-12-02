@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Answers to common questions about Cuban link prices, melt value, fair premiums over melt, 10K vs 14K gold, selling scrap gold, hallmarks, and how the live gold price on this site works.">
 <meta name="theme-color" content="#0b0c0c">
@@ -39,44 +42,7 @@
   .pagehead h1 em{font-family:Georgia,serif;font-weight:400;color:#e3b341}
   .pagehead .lede{color:#aaa99f;font-size:16px;max-width:640px;line-height:1.6}
   /* FAQ master-detail: question pills left, one answer card right */
-  .fq-shell{display:grid;grid-template-columns:minmax(280px,.85fr) minmax(0,1.15fr);grid-template-areas:"list card" "contact card";gap:20px 32px;max-width:1120px;align-items:start}
-  .fq-list{grid-area:list;display:flex;flex-direction:column;gap:8px}
-  .fq-tab{appearance:none;width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 17px;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--muted);font-family:inherit;font-size:14.5px;font-weight:600;line-height:1.35;text-align:left;cursor:pointer;transition:background .25s ease,color .25s ease,border-color .25s ease}
-  .fq-tab:hover{color:var(--txt);background:var(--panel)}
-  .fq-tab:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-  .fq-arrow{display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border:1px solid var(--line);border-radius:50%;color:var(--gold);font-size:15px;line-height:1;opacity:0;transform:translateX(-4px);transition:opacity .25s ease,transform .25s ease,background .25s ease,color .25s ease}
-  .fq-tab[aria-selected="true"]{background:var(--panel2);color:var(--txt);border-color:rgba(227,179,65,.45)}
-  .fq-tab[aria-selected="true"] .fq-arrow{opacity:1;transform:none;background:var(--gold);border-color:var(--gold);color:#15130e}
-  .fq-contact{grid-area:contact;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px;line-height:1.6}
-  .fq-contact a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(227,179,65,.4)}
-  .fq-panels{grid-area:card}
-  .fq-panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(26px,3.6vw,42px);min-height:480px;box-shadow:0 30px 60px -40px rgba(0,0,0,.85)}
-  .fq-panel[hidden]{display:none}
-  .fq-kicker{font-size:10px;letter-spacing:.2em;color:#c5b58c;font-weight:700;text-transform:uppercase;margin-bottom:16px}
-  .fq-panel h2{font-size:clamp(24px,3vw,32px);font-weight:600;letter-spacing:-.03em;line-height:1.15;margin:0 0 14px}
-  .fq-panel p{color:#c9c6bb;font-size:15.5px;line-height:1.75;margin:0}
-  .fq-panel p a{color:var(--gold)}
-  .fq-sign{display:flex;align-items:center;gap:14px;margin-top:32px;padding-top:22px;border-top:1px solid var(--line)}
-  .fq-avatar{display:grid;place-items:center;flex:0 0 50px;width:50px;height:50px;border-radius:50%;background:var(--panel2);border:1px solid rgba(227,179,65,.55);color:var(--gold);font-weight:900;font-size:15px;letter-spacing:.04em}
-  .fq-sign b{display:block;font-size:15px;letter-spacing:.02em}
-  .fq-sign b span{color:var(--gold)}
-  .fq-sign small{display:block;color:var(--muted);font-size:9.5px;letter-spacing:.16em;font-weight:700;text-transform:uppercase;margin-top:4px}
-  .fq-help{margin-left:auto;text-align:right}
-  .fq-help small{display:block;color:var(--muted);font-size:10px;letter-spacing:.18em;font-weight:700;text-transform:uppercase;margin:0 0 8px}
-  .fq-vote{display:flex;gap:8px;justify-content:flex-end}
-  .fq-vote button{appearance:none;border:1px solid var(--line);background:transparent;border-radius:999px;padding:7px 14px;font-family:inherit;font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--txt);cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease}
-  .fq-vote button:hover,.fq-vote button.selected{background:var(--gold);color:#15130e;border-color:var(--gold)}
-  .fq-thanks{min-height:17px;margin-top:7px;color:var(--gold);font-size:12px}
   @media(max-width:860px){
-    .fq-shell{grid-template-columns:1fr;grid-template-areas:"list" "card" "contact";gap:18px}
-    .fq-list{flex-direction:row;overflow-x:auto;padding:2px 2px 10px;scroll-snap-type:x mandatory;scrollbar-width:none}
-    .fq-list::-webkit-scrollbar{display:none}
-    .fq-tab{flex:0 0 78%;scroll-snap-align:start;border-color:var(--line);border-radius:16px;background:var(--panel);padding:14px 15px}
-    .fq-tab .fq-arrow{opacity:1;transform:none}
-    .fq-panel{border-radius:16px;padding:24px 20px;min-height:0}
-    .fq-sign{flex-wrap:wrap;align-items:flex-start}
-    .fq-help{margin-left:0;text-align:left;width:100%}
-    .fq-vote{justify-content:flex-start}
   }
   .learn{padding:52px 0 10px}
   .learn h2{font-size:26px;font-weight:500;letter-spacing:-.035em;margin:14px 0 22px}
@@ -96,6 +62,59 @@
   .footnav a:hover{color:var(--gold)}
   @media(max-width:860px){nav{display:none}.wrap{padding:0 18px 30px}.learn-grid{grid-template-columns:1fr;gap:24px}footer span{float:none;display:block;margin-top:10px}.pagehead{padding-top:30px}}
   @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+  /* FAQ in the Armin Salon treatment: ivory band, Cormorant + Jost, soft pills, white card */
+  .faqband{--ivory:#FAF7F1;--cream:#F1EAE0;--ink:#23201C;--soft:#6F675C;--gold:#A98B5F;--clay:#B26A35;--line:#DDD3C4;--deep:#1C1A17;background:var(--ivory);color:var(--ink);font-family:"Jost",sans-serif;padding:80px 0 0;margin:54px 0 0}
+  .faqband .faq{max-width:1180px;margin:0 auto;padding:0 28px 96px}
+  .faqband .faq-head{display:flex;justify-content:space-between;align-items:flex-end;gap:44px;margin-bottom:38px}
+  .faqband .faq-label{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:500}
+  .faqband .faq h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(34px,4.4vw,50px);line-height:1.08;margin:16px 0 0;color:var(--ink);letter-spacing:0}
+  .faqband .faq-intro{max-width:360px;color:var(--soft);font-size:15.5px;line-height:1.7;padding-bottom:5px;margin:0}
+  .faqband .faq-shell{display:grid;grid-template-columns:minmax(290px,.82fr) minmax(0,1.18fr);grid-template-areas:"list card" "contact card";gap:20px 32px;align-items:start}
+  .faqband .faq-list{grid-area:list;display:flex;flex-direction:column;gap:8px}
+  .faqband .faq-tab{appearance:none;width:100%;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:17px 18px;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--soft);font:400 15.5px/1.35 "Jost",sans-serif;text-align:left;cursor:pointer;transition:background .25s ease,color .25s ease,border-color .25s ease,box-shadow .25s ease}
+  .faqband .faq-tab:hover{color:var(--ink);background:rgba(255,253,248,.75)}
+  .faqband .faq-tab:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .faqband .faq-arrow{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;color:var(--gold);font-size:17px;line-height:1;opacity:0;transform:translateX(-4px);transition:opacity .25s ease,transform .25s ease,background .25s ease,color .25s ease}
+  .faqband .faq-tab[aria-selected="true"]{background:#FFFDF8;color:var(--ink);border-color:rgba(169,139,95,.52);box-shadow:0 16px 34px -24px rgba(35,32,28,.45)}
+  .faqband .faq-tab[aria-selected="true"] .faq-arrow{opacity:1;transform:none;background:var(--ink);border-color:var(--ink);color:#F7F1E5}
+  .faqband .faq-contact{grid-area:contact;margin-top:6px;padding:20px 4px 0;border-top:1px solid var(--line);color:var(--soft);font-size:14.5px;line-height:1.65}
+  .faqband .faq-contact a{color:var(--clay);font-weight:500;text-decoration:none;border-bottom:1px solid rgba(178,106,53,.45)}
+  .faqband .faq-panels{grid-area:card}
+  .faqband .faq-panel{background:#FFFDF8;border:1px solid rgba(169,139,95,.52);border-radius:30px;padding:clamp(28px,4vw,46px);box-shadow:0 34px 70px -42px rgba(35,32,28,.5),inset 0 0 0 4px rgba(250,247,241,.65);min-height:432px}
+  .faqband .faq-panel[hidden]{display:none}
+  .faqband .faq-kicker{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:18px}
+  .faqband .faq-panel h3{font-family:"Cormorant Garamond",serif;font-size:clamp(28px,3.2vw,38px);line-height:1.15;font-weight:500;margin:0 0 16px;color:var(--ink)}
+  .faqband .faq-panel p{color:var(--soft);font-size:17px;line-height:1.8;max-width:620px;margin:0}
+  .faqband .faq-panel p + p{margin-top:14px}
+  .faqband .faq-panel p a{color:var(--clay);font-weight:500;text-decoration:none;border-bottom:1px solid rgba(178,106,53,.45)}
+  .faqband .faq-panel ul{color:var(--soft);font-size:17px;line-height:1.8;margin:10px 0 0;padding-left:22px}
+  .faqband .faq-sign{display:flex;align-items:center;gap:14px;margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+  .faqband .faq-avatar{display:grid;place-items:center;flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:var(--deep);color:#EADFC8;font-family:"Cormorant Garamond",serif;font-size:21px;line-height:1;border:1px solid rgba(169,139,95,.72);box-shadow:0 0 0 4px var(--cream)}
+  .faqband .faq-sign b{display:block;font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:600;line-height:1.1;color:var(--ink)}
+  .faqband .faq-sign span{display:block;color:var(--soft);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;margin-top:3px}
+  .faqband .faq-help{margin-left:auto;text-align:right}
+  .faqband .faq-help small{display:block;color:var(--soft);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:8px}
+  .faqband .faq-vote{display:flex;gap:8px;justify-content:flex-end}
+  .faqband .faq-vote button{appearance:none;border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 15px;font:500 11.5px "Jost",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease}
+  .faqband .faq-vote button:hover,.faqband .faq-vote button.selected{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+  .faqband .faq-thanks{min-height:18px;margin-top:8px;color:var(--clay);font-size:12.5px;line-height:1.35}
+  @media (max-width:820px){
+    .faqband{padding:58px 0 0;margin-top:36px}
+    .faqband .faq{padding:0 18px 76px}
+    .faqband .faq-head{display:block;margin-bottom:26px}
+    .faqband .faq-intro{margin-top:14px;max-width:520px;padding-bottom:0}
+    .faqband .faq-shell{grid-template-columns:1fr;grid-template-areas:"list" "card" "contact";gap:18px}
+    .faqband .faq-list{flex-direction:row;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory;scrollbar-width:none}
+    .faqband .faq-list::-webkit-scrollbar{display:none}
+    .faqband .faq-tab{flex:0 0 76%;scroll-snap-align:start;border-color:var(--line);border-radius:22px;background:rgba(255,253,248,.55);padding:16px}
+    .faqband .faq-tab .faq-arrow{opacity:1;transform:none}
+    .faqband .faq-panel{border-radius:24px;padding:27px 22px;min-height:0}
+    .faqband .faq-sign{align-items:flex-start;flex-wrap:wrap}
+    .faqband .faq-help{margin-left:0;text-align:left;width:100%}
+    .faqband .faq-vote{justify-content:flex-start}
+    .faqband .faq-contact{margin-top:0}
+  }
 </style>
 <style>
   .menubtn{display:none}
@@ -243,149 +262,160 @@
     <a href="/contact.html">Contact</a>
   </div>
 
-  <div class="pagehead"><span class="eyebrow">QUESTIONS, ANSWERED</span><h1>Frequently asked <em>questions.</em></h1><p class="lede">Straight answers about Cuban link prices, melt value, premiums, karats, and selling gold — the same questions the calculator was built to settle.</p></div>
-
-  <div class="fq-shell">
-    <div class="fq-list" role="tablist" aria-label="Frequently asked questions">
-      <button class="fq-tab" id="fq-tab-estimator" role="tab" aria-selected="true" aria-controls="fq-panel-estimator" tabindex="0"><span>How accurate is the Cuban link weight estimator?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="fq-tab" id="fq-tab-melt" role="tab" aria-selected="false" aria-controls="fq-panel-melt" tabindex="-1"><span>What is melt value, in plain terms?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="fq-tab" id="fq-tab-premium" role="tab" aria-selected="false" aria-controls="fq-panel-premium" tabindex="-1"><span>What premium over melt is fair for a Cuban link chain?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="fq-tab" id="fq-tab-karat-choice" role="tab" aria-selected="false" aria-controls="fq-panel-karat-choice" tabindex="-1"><span>Should I buy 10K or 14K?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="fq-tab" id="fq-tab-live-price" role="tab" aria-selected="false" aria-controls="fq-panel-live-price" tabindex="-1"><span>Where does the live gold price come from?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="fq-tab" id="fq-tab-store-price" role="tab" aria-selected="false" aria-controls="fq-panel-store-price" tabindex="-1"><span>Why is the store price so much higher than the melt value?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="fq-tab" id="fq-tab-scrap" role="tab" aria-selected="false" aria-controls="fq-panel-scrap" tabindex="-1"><span>What will I actually get if I sell my chain for scrap?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="fq-tab" id="fq-tab-stamp" role="tab" aria-selected="false" aria-controls="fq-panel-stamp" tabindex="-1"><span>What is the difference between 14K and a 585 stamp?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="fq-tab" id="fq-tab-hollow" role="tab" aria-selected="false" aria-controls="fq-panel-hollow" tabindex="-1"><span>Does a hollow chain have less gold value than a solid one?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="fq-tab" id="fq-tab-units" role="tab" aria-selected="false" aria-controls="fq-panel-units" tabindex="-1"><span>What are grams, pennyweight, troy ounces, and tola?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="fq-tab" id="fq-tab-hallmark" role="tab" aria-selected="false" aria-controls="fq-panel-hallmark" tabindex="-1"><span>Can I value a piece by its hallmark instead of its karat?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="fq-tab" id="fq-tab-about-site" role="tab" aria-selected="false" aria-controls="fq-panel-about-site" tabindex="-1"><span>Does this site buy or sell gold?</span><span class="fq-arrow" aria-hidden="true">&rarr;</span></button>
+</div>
+<div class="faqband">
+  <section class="faq" aria-label="Frequently asked questions">
+    <div class="faq-head">
+      <div>
+        <div class="faq-label">Know Your Gold</div>
+        <h1>Frequently asked questions.</h1>
+      </div>
+      <p class="faq-intro">Straight answers about Cuban link prices, melt value, premiums, karats, and selling gold, the same questions the calculator was built to settle.</p>
     </div>
-    <div class="fq-panels">
-      <article class="fq-panel" id="fq-panel-estimator" role="tabpanel" aria-labelledby="fq-tab-estimator">
-        <div class="fq-kicker">The Estimator</div>
-        <h2>How accurate is the Cuban link weight estimator?</h2>
+    <div class="faq-shell">
+      <div class="faq-list" role="tablist" aria-label="Frequently asked questions">
+      <button class="faq-tab" id="faq-tab-estimator" role="tab" aria-selected="true" aria-controls="faq-panel-estimator" tabindex="0"><span>How accurate is the Cuban link weight estimator?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      <button class="faq-tab" id="faq-tab-melt" role="tab" aria-selected="false" aria-controls="faq-panel-melt" tabindex="-1"><span>What is melt value, in plain terms?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      <button class="faq-tab" id="faq-tab-premium" role="tab" aria-selected="false" aria-controls="faq-panel-premium" tabindex="-1"><span>What premium over melt is fair for a Cuban link chain?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      <button class="faq-tab" id="faq-tab-karat-choice" role="tab" aria-selected="false" aria-controls="faq-panel-karat-choice" tabindex="-1"><span>Should I buy 10K or 14K?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      <button class="faq-tab" id="faq-tab-live-price" role="tab" aria-selected="false" aria-controls="faq-panel-live-price" tabindex="-1"><span>Where does the live gold price come from?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      <button class="faq-tab" id="faq-tab-store-price" role="tab" aria-selected="false" aria-controls="faq-panel-store-price" tabindex="-1"><span>Why is the store price so much higher than the melt value?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      <button class="faq-tab" id="faq-tab-scrap" role="tab" aria-selected="false" aria-controls="faq-panel-scrap" tabindex="-1"><span>What will I actually get if I sell my chain for scrap?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      <button class="faq-tab" id="faq-tab-stamp" role="tab" aria-selected="false" aria-controls="faq-panel-stamp" tabindex="-1"><span>What is the difference between 14K and a 585 stamp?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      <button class="faq-tab" id="faq-tab-hollow" role="tab" aria-selected="false" aria-controls="faq-panel-hollow" tabindex="-1"><span>Does a hollow chain have less gold value than a solid one?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      <button class="faq-tab" id="faq-tab-units" role="tab" aria-selected="false" aria-controls="faq-panel-units" tabindex="-1"><span>What are grams, pennyweight, troy ounces, and tola?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      <button class="faq-tab" id="faq-tab-hallmark" role="tab" aria-selected="false" aria-controls="faq-panel-hallmark" tabindex="-1"><span>Can I value a piece by its hallmark instead of its karat?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      <button class="faq-tab" id="faq-tab-about-site" role="tab" aria-selected="false" aria-controls="faq-panel-about-site" tabindex="-1"><span>Does this site buy or sell gold?</span><span class="faq-arrow" aria-hidden="true">&rarr;</span></button>
+      </div>
+      <div class="faq-contact">Not covered here? Send your question through the <a href="/contact.html">contact page</a>.</div>
+      <div class="faq-panels">
+      <article class="faq-panel" id="faq-panel-estimator" role="tabpanel" aria-labelledby="faq-tab-estimator">
+        <div class="faq-kicker">The Estimator</div>
+        <h3>How accurate is the Cuban link weight estimator?</h3>
         <p>The estimator models a solid Miami Cuban link from its length and width, using alloy densities for each karat, and it is calibrated against published handmade maker specifications — for example, a solid 14K chain at 12mm wide and 24 inches long comes out at roughly 265 grams. Because individual makers vary in link profile, spacing, and clasp weight, every estimate is shown as a range of about −12% to +20% rather than a single exact figure. A measured weight on a jewelry scale is always more accurate, and you should use one whenever you have it. The <a href="/methodology.html">methodology page</a> publishes the model, its calibration, and its limits in full.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
-      <article class="fq-panel" id="fq-panel-melt" role="tabpanel" aria-labelledby="fq-tab-melt" hidden>
-        <div class="fq-kicker">Melt Value</div>
-        <h2>What is melt value, in plain terms?</h2>
+      <article class="faq-panel" id="faq-panel-melt" role="tabpanel" aria-labelledby="faq-tab-melt" hidden>
+        <div class="faq-kicker">Melt Value</div>
+        <h3>What is melt value, in plain terms?</h3>
         <p>Melt value is the worth of the gold inside an item at the current market price: weight in grams, multiplied by purity, multiplied by the price of pure gold per gram. It counts only the metal. It ignores craftsmanship, brand, and gemstones, which is exactly why it is useful — it is the constant underneath a retailer's price (melt plus a premium) and a scrap buyer's offer (melt minus a deduction). Our guide on <a href="/what-is-melt-value.html">what melt value means</a> works through a full example.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
-      <article class="fq-panel" id="fq-panel-premium" role="tabpanel" aria-labelledby="fq-tab-premium" hidden>
-        <div class="fq-kicker">Pricing</div>
-        <h2>What premium over melt is fair for a Cuban link chain?</h2>
+      <article class="faq-panel" id="faq-panel-premium" role="tabpanel" aria-labelledby="faq-tab-premium" hidden>
+        <div class="faq-kicker">Pricing</div>
+        <h3>What premium over melt is fair for a Cuban link chain?</h3>
         <p>There is no single fair percentage, because the premium pays for everything from hand-filing each link to the seller's rent and warranty. Handmade Miami links legitimately carry higher premiums than machine-made or cast chains, and branded retailers charge more than independent jewelers. What you can do is measure: run the same specification through the quote checker on the <a href="/#calculator">calculator page</a> for several sellers and compare the premium percentage and price per gram side by side. A premium you have compared is a decision; a premium you have not measured is a guess.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
-      <article class="fq-panel" id="fq-panel-karat-choice" role="tabpanel" aria-labelledby="fq-tab-karat-choice" hidden>
-        <div class="fq-kicker">Karats</div>
-        <h2>Should I buy 10K or 14K?</h2>
+      <article class="faq-panel" id="faq-panel-karat-choice" role="tabpanel" aria-labelledby="faq-tab-karat-choice" hidden>
+        <div class="faq-kicker">Karats</div>
+        <h3>Should I buy 10K or 14K?</h3>
         <p>Buy 10K if budget comes first: it is the cheapest per gram, because only 41.7% of it is gold. Buy 14K if you want the balance most buyers choose — 58.3% gold, richer color, and the standard karat for US jewelry, which keeps resale straightforward; that is why it is the Miami standard. How any karat wears depends on its alloy and how the piece is made, not the karat number alone. Either way, compare total price against total weight and karat, never against dimensions alone.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
-      <article class="fq-panel" id="fq-panel-live-price" role="tabpanel" aria-labelledby="fq-tab-live-price" hidden>
-        <div class="fq-kicker">The Live Price</div>
-        <h2>Where does the live gold price come from?</h2>
+      <article class="faq-panel" id="faq-panel-live-price" role="tabpanel" aria-labelledby="faq-tab-live-price" hidden>
+        <div class="faq-kicker">The Live Price</div>
+        <h3>Where does the live gold price come from?</h3>
         <p>The calculator loads the current spot price of gold — US dollars per troy ounce — from a live market feed when the page opens, and you can refresh it at any time. The price is editable, so you can also type in a reference price of your own. If the feed is ever unavailable, the site labels the price status and keeps the last displayed price rather than pretending it is live, and the day-change indicator on the market tile comes from a public gold price feed as a cross-check.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
-      <article class="fq-panel" id="fq-panel-store-price" role="tabpanel" aria-labelledby="fq-tab-store-price" hidden>
-        <div class="fq-kicker">Pricing</div>
-        <h2>Why is the store price so much higher than the melt value?</h2>
+      <article class="faq-panel" id="faq-panel-store-price" role="tabpanel" aria-labelledby="faq-tab-store-price" hidden>
+        <div class="faq-kicker">Pricing</div>
+        <h3>Why is the store price so much higher than the melt value?</h3>
         <p>Because the store is selling a finished chain, not a pile of metal. The gap between price and melt — the premium over melt — covers making and finishing the chain, the clasp, the seller's overhead and brand, and their profit, combined. The premium measures the size of that total gap; it cannot tell you how much of it is any one seller's profit. Knowing the size of the gap is still what lets you compare two stores honestly.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
-      <article class="fq-panel" id="fq-panel-scrap" role="tabpanel" aria-labelledby="fq-tab-scrap" hidden>
-        <div class="fq-kicker">Selling</div>
-        <h2>What will I actually get if I sell my chain for scrap?</h2>
+      <article class="faq-panel" id="faq-panel-scrap" role="tabpanel" aria-labelledby="faq-tab-scrap" hidden>
+        <div class="faq-kicker">Selling</div>
+        <h3>What will I actually get if I sell my chain for scrap?</h3>
         <p>Typically a percentage of melt value, minus any fees the buyer charges for testing or processing. The selling view on the <a href="/#calculator">calculator page</a> models this: set the buyer's percentage and fees and it shows the payout, or enter a real offer and it tells you what percentage of melt that offer works out to. Percentages vary widely between buyers, so collect several offers. And remember that a clean, intact chain in a popular size can sometimes beat its scrap value in a private or resale sale, because that buyer is purchasing a chain rather than raw material.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
-      <article class="fq-panel" id="fq-panel-stamp" role="tabpanel" aria-labelledby="fq-tab-stamp" hidden>
-        <div class="fq-kicker">Karats</div>
-        <h2>What is the difference between 14K and a 585 stamp?</h2>
+      <article class="faq-panel" id="faq-panel-stamp" role="tabpanel" aria-labelledby="faq-tab-stamp" hidden>
+        <div class="faq-kicker">Karats</div>
+        <h3>What is the difference between 14K and a 585 stamp?</h3>
         <p>14K is a name for a purity: 14 parts gold out of 24, which is 58.33% — a fineness of 583. A 585 stamp states the fineness directly: at least 58.5% gold, slightly more than nominal 14K requires. Makers use the 585 mark to state a fineness slightly above the 14K minimum — and an individual piece's actual purity is established by testing, not assumed from the stamp. The difference is small but real, and the calculator's fineness box lets you value a piece at its exact stamp instead of the rounded karat.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
-      <article class="fq-panel" id="fq-panel-hollow" role="tabpanel" aria-labelledby="fq-tab-hollow" hidden>
-        <div class="fq-kicker">Hollow vs Solid</div>
-        <h2>Does a hollow chain have less gold value than a solid one?</h2>
+      <article class="faq-panel" id="faq-panel-hollow" role="tabpanel" aria-labelledby="faq-tab-hollow" hidden>
+        <div class="faq-kicker">Hollow vs Solid</div>
+        <h3>Does a hollow chain have less gold value than a solid one?</h3>
         <p>At the same measured weight and purity, no — gold value follows the metal that is actually there. The catch is that a hollow chain weighs far less than a solid chain of the same outside dimensions, so two chains that look identical can have very different melt values. The weight estimator on this site models solid chains only. For a hollow or semi-hollow piece, weigh it and enter the measured weight.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
-      <article class="fq-panel" id="fq-panel-units" role="tabpanel" aria-labelledby="fq-tab-units" hidden>
-        <div class="fq-kicker">Units</div>
-        <h2>What are grams, pennyweight, troy ounces, and tola?</h2>
+      <article class="faq-panel" id="faq-panel-units" role="tabpanel" aria-labelledby="faq-tab-units" hidden>
+        <div class="faq-kicker">Units</div>
+        <h3>What are grams, pennyweight, troy ounces, and tola?</h3>
         <p>They are four units used to weigh gold. The gram is the standard unit in most of the world. A pennyweight (dwt) equals 1.555 grams and is still common with US jewelers. A troy ounce equals 31.1035 grams and is the unit gold prices are quoted in — note that it is heavier than a household (avoirdupois) ounce, so never mix the two. A tola equals 11.6638 grams and is widely used in South Asian gold markets. The calculator accepts all four and preserves the actual weight when you switch between them.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
-      <article class="fq-panel" id="fq-panel-hallmark" role="tabpanel" aria-labelledby="fq-tab-hallmark" hidden>
-        <div class="fq-kicker">Hallmarks</div>
-        <h2>Can I value a piece by its hallmark instead of its karat?</h2>
+      <article class="faq-panel" id="faq-panel-hallmark" role="tabpanel" aria-labelledby="faq-tab-hallmark" hidden>
+        <div class="faq-kicker">Hallmarks</div>
+        <h3>Can I value a piece by its hallmark instead of its karat?</h3>
         <p>Yes. Hallmark stamps state fineness in parts per thousand — 375, 585, 750, 916, 999 — and the calculator has a fineness box that accepts any stamp and values the piece at that exact purity. Use it when a piece is stamped but not karat-marked, or when you want the more precise figure a 585 stamp gives you over nominal 14K. Keep in mind that a stamp is the maker's claim; only testing verifies the metal.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
-      <article class="fq-panel" id="fq-panel-about-site" role="tabpanel" aria-labelledby="fq-tab-about-site" hidden>
-        <div class="fq-kicker">About This Site</div>
-        <h2>Does this site buy or sell gold?</h2>
+      <article class="faq-panel" id="faq-panel-about-site" role="tabpanel" aria-labelledby="faq-tab-about-site" hidden>
+        <div class="faq-kicker">About This Site</div>
+        <h3>Does this site buy or sell gold?</h3>
         <p>No. Cuban Link Calculator is an educational calculator. It displays no jewelry listings, sells nothing, buys nothing, and has no jeweler affiliations or sponsored placements. The store prices and payouts it shows are scenarios built from numbers you enter or select, not offers from any seller or buyer. Always confirm weight, fineness, and fees with the actual business you are dealing with.</p>
-        <div class="fq-sign">
-          <div class="fq-avatar" aria-hidden="true">CL</div>
-          <div><b>Cuban Link <span>Calculator</span></b><small>Know your gold. Know your price.</small></div>
-          <div class="fq-help"><small>Was this helpful?</small><div class="fq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="fq-thanks" aria-live="polite"></div></div>
+        <div class="faq-sign">
+          <div class="faq-avatar" aria-hidden="true">CL</div>
+          <div><b>Cuban Link Calculator</b><span>Know your gold. Know your price.</span></div>
+          <div class="faq-help"><small>Was this helpful?</small><div class="faq-vote"><button type="button" data-vote="yes">Yes</button><button type="button" data-vote="no">No</button></div><div class="faq-thanks" aria-live="polite"></div></div>
         </div>
       </article>
+      </div>
     </div>
-    <p class="fq-contact">Not covered here? Send your question through the <a href="/contact.html">contact page</a>.</p>
-  </div>
+  </section>
+</div>
+<div class="wrap">
 
-  <section class="learn"><span class="eyebrow">KEEP READING</span><h2>More gold knowledge.</h2><div class="learn-grid"><article><span>GUIDE</span><h3><a href="/how-to-buy-a-cuban-link-chain.html">How to buy a Cuban link chain</a></h3><p>How pricing works, what drives the premium, and the questions to ask before you pay.</p></article><article><span>GUIDE</span><h3><a href="/gold-karats-explained.html">Gold karats explained</a></h3><p>Purity, fineness, hallmarks, and why a 585 stamp is not quite the same thing as 14K.</p></article><article><span>GUIDE</span><h3><a href="/what-is-melt-value.html">What is melt value?</a></h3><p>What the gold in your chain is worth, why melt is not the check you get, and how buyers price scrap.</p></article></div></section>
+    <section class="learn"><span class="eyebrow">KEEP READING</span><h2>More gold knowledge.</h2><div class="learn-grid"><article><span>GUIDE</span><h3><a href="/how-to-buy-a-cuban-link-chain.html">How to buy a Cuban link chain</a></h3><p>How pricing works, what drives the premium, and the questions to ask before you pay.</p></article><article><span>GUIDE</span><h3><a href="/gold-karats-explained.html">Gold karats explained</a></h3><p>Purity, fineness, hallmarks, and why a 585 stamp is not quite the same thing as 14K.</p></article><article><span>GUIDE</span><h3><a href="/what-is-melt-value.html">What is melt value?</a></h3><p>What the gold in your chain is worth, why melt is not the check you get, and how buyers price scrap.</p></article></div></section>
 
   <footer><b>CUBAN LINK CALCULATOR</b><span>Know your gold. Know your price.</span><p>Estimates for education. Values depend on the entered weight, purity and gold price. No jeweler affiliations or sponsored listings in this version.</p><p class="footnav"><a href="/how-to-buy-a-cuban-link-chain.html">Buyer's Guide</a> · <a href="/gold-karats-explained.html">Karats Explained</a> · <a href="/what-is-melt-value.html">Melt Value</a> · <a href="/gold-calculator.html">Gold Calculator</a> · <a href="/compare.html">Compare Quotes</a> · <a href="/weight-chart.html">Weight Chart</a> · <a href="/comparisons.html">Comparisons</a> · <a href="/melt-percentage.html">Payout %</a> · <a href="/faq.html">FAQ</a> · <a href="/about.html">About</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Service</a> · <a href="/disclaimer.html">Disclaimer</a> · <a href="/contact.html">Contact</a></p></footer>
 </div>
@@ -396,8 +426,8 @@
 
 <script>
   (function(){
-    var tabs = Array.prototype.slice.call(document.querySelectorAll('.fq-tab'));
-    var panels = Array.prototype.slice.call(document.querySelectorAll('.fq-panel'));
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.faq-tab'));
+    var panels = Array.prototype.slice.call(document.querySelectorAll('.faq-panel'));
     function select(tab, focus){
       tabs.forEach(function(item){
         var active = item === tab;
@@ -418,13 +448,13 @@
         if(next){ e.preventDefault(); select(next, true); }
       });
     });
-    document.querySelectorAll('.fq-panel').forEach(function(panel){
-      var thanks = panel.querySelector('.fq-thanks');
+    document.querySelectorAll('.faq-panel').forEach(function(panel){
+      var thanks = panel.querySelector('.faq-thanks');
       panel.querySelectorAll('[data-vote]').forEach(function(button){
         button.addEventListener('click', function(){
           panel.querySelectorAll('[data-vote]').forEach(function(item){ item.classList.remove('selected'); });
           button.classList.add('selected');
-          thanks.textContent = button.getAttribute('data-vote') === 'yes' ? 'Thank you. Glad it helped.' : 'Thank you. The contact page is below if you still need us.';
+          thanks.textContent = button.getAttribute('data-vote') === 'yes' ? 'Thank you. We are glad that helped.' : 'Thank you. Send the question through the contact page and we will clarify.';
         });
       });
     });
